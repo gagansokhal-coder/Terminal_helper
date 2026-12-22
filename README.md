@@ -6,6 +6,7 @@
 
 [![CI](https://github.com/gagansokhal-coder/Terminal_helper/actions/workflows/ci.yml/badge.svg)](https://github.com/gagansokhal-coder/Terminal_helper/actions/workflows/ci.yml)
 [![Release](https://github.com/gagansokhal-coder/Terminal_helper/actions/workflows/release.yml/badge.svg)](https://github.com/gagansokhal-coder/Terminal_helper/releases)
+[![Agensi](https://img.shields.io/badge/Agensi-Terminal_Helper-1f6feb)](https://www.agensi.io/skills/terminal-helper)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 </div>
@@ -55,6 +56,18 @@ irm https://ggnmem.mytechy.in/install.ps1 | iex
 *This bootstrap script detects your architecture, installs the latest pre-built binaries, and configures your shell hooks automatically.*
 
 For manual installations or WSL details, see [INSTALL.md](INSTALL.md).
+
+---
+
+## ⚡ Use with AI Coding Agents (Agensi)
+
+Prefer a one-click install for your AI workflow? Terminal Helper is officially available on Agensi for $1 (one-time purchase).
+
+*   **Instant Agent Setup:** Install directly into Claude Code, Cursor, Codex, and other MCP-compatible agents.
+*   **100% Local & Private:** Search, recall, and explain past terminal commands using local semantic memory that never leaves your machine.
+*   **Support Development:** Grab the packaged skill on [Agensi](https://www.agensi.io/skills/terminal-helper) to support ongoing updates.
+
+[![Terminal Helper on Agensi](assets/badges/agensi-badge.svg)](https://www.agensi.io/skills/terminal-helper)
 
 ---
 
